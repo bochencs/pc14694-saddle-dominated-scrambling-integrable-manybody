@@ -1,0 +1,16 @@
+=== Lean 4.35.0 (-DwarningAsError=true) ===
+'PC14694.speed_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14694.incoming_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14694.initial_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14694.flow_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14694.stable_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14694.action_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14694.single_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC14694.cube_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Offline Verifier (python3 -I -B verify_pc14694.py) ===
+PASS  exact polynomial identities and branch, power, sign controls
+PASS  512 stable data and 512 action cubes, exact rational arithmetic
+PASS  truncated scaled quadrature ratios at times 10, 14, 18, 25
+      1.0000000286, 1.0000000055, 1.0000000054, 1.0000000054
+PASS  2000 Weyl multiplier stress cases
